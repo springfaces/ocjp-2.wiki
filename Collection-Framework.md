@@ -56,5 +56,20 @@
 ***
 
 
+# Collection
 
-         
+     * A group of individual objects as a single entity is called Collection
+
+## Collection Framework
+     * It defines several classes and interfaces, which can be used to represent a group of objects as a single entity.
+
+# 9 Key interfaces of Collection framework
+     * Collection
+     * List
+     * Set
+     * SortedSet
+     * NavigableSet
+     * Queue
+     * Map
+     * SortedMap
+     * NavigableMap         
