@@ -129,4 +129,38 @@
 
 
 
+### Collection Framework
+* collectin (i) : 
+   * If you want to represent a group of individual objects as a single entity then we should go for collections
+   * collection interface defines the most common method which can be applied for any collection object
+   * the following is the list of mehtods present in the collection interface
+        * boolean add(Object o)
+        * boolean addAll(Collection c)
+        * boolean remove(Object o)
+        * boolean removeAll(Collection c)
+        * boolean retianAll(Collection c)
+        * void clear()
+        * boolean isEmpty()
+        * int size()
+        * boolean contains(Object o)
+        * boolean contiansAll(Colleciton c)
+        * Object[] toArray()
+        * Iterator iterator()
 
+## List 
+ * List is the child interface of collection
+ * If we want to represent a group of individual objects where duplicates are allowed and insertion order is preserved
+ * Insertion order is preserved by means of index
+ * we can differenitate duplicate object by using index. Hence index plays a very important role in List.
+ *  List interface defines following methods
+             * boolean add(int index, Object o)
+             * boolean addAll(int index, Colleciton c)
+             * Object remove(int index)
+             * Object get(int index)
+             * object set(int index, Object new)
+             * int indexOf(Object o)
+             * int lastIndexOf(Object o)
+             * ListIterator listIterator()
+     * List contians classes ArrayList, VectorList, Stack  
+
+## ArrayList
