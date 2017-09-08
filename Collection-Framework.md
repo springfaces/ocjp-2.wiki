@@ -73,3 +73,60 @@
      * Map
      * SortedMap
      * NavigableMap         
+
+* Collection: A group of individual objects as a single entity is called collection.
+  * collection is an interface, can be used to represent a group of individual objects as a single entity where as 
+  * Collections is an utitlity class, present in java.util package to define serverla utility methods for collections
+
+*List: It is the child interface of the collection
+  * If we want to represent a group of individual objects where insertion order is preserved and duplicates are allowed.
+    Then we should go for List.
+
+                 List ------------->ArrayList
+                     |_________________ LinkedList
+                     |__________________Vector -----> Stack
+
+
+  * Vector and Stack are reengineered in 1.2 version to fit into Collectionframe work
+
+## Set
+* It is the child of collection
+* If we want to represent a group of individual Object where duplicates are not allowed and insertion order is not preserved 
+             collection ------------> set ---------------> HashSet----->LinkedHashSet
+
+## SortedSet 
+ * It is the child interface of set
+ * If we want ot represent a gorup of individual objects, according to some sorting order then we shold go for sortedset
+ 
+## NavigableSet
+ * It is child interfacde of SortedSet to provide serveral method for navigation purposes
+ * It is introduced in 1.6
+
+               collection ----> set---> sortedset-----> navigableset----> Treeset
+
+## Queue: 
+  * It is the child interface of collection
+  * if we want to represent a group of individual objects prior to processin then we should go for queue
+
+    collection -----------queue -----------------priorityqueue
+                            |
+                            |
+                            |--------------------BlockingQueue
+                                                      |--------------------priorityBlockingqueue
+                                                      |--------------------linkedblocking queue
+ 
+
+ * All the above interfaces colleciton list set sortedset navigable set queue ment for representing a gorup of individual objects
+ * If we want to represent a goup of objects are key pair then we should go for Map
+
+
+## Map:
+ * If we want to represent a group of objects as key-value pair then we should go for Map
+ * Both key and value are objects only 
+ * duplicate key are not allowed but duplicate values are allowed
+
+ map (hasmap--hashtable, Identityhashmap, weakhashmap, hashtable, sortedmap navigablemap sortedmap, treemap.
+
+
+
+
