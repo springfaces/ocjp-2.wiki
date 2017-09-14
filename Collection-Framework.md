@@ -16,10 +16,28 @@
 
 ## Collections
 
-1 Collections are growable in nature
+* Collections are growable in nature
 * Memory point of view collections concept is highly recommended to use
 * Performance point of view colections is not recommended to use
 * Collections can hold both homogenous and heterogenous objects
 * Underlying ds is abvailable for every collectoin class hence ready made mehtod support is availabe
+
+
+**A group of individual objects as a single entity is called collection**
+
+* It defines severalk classes and interfaces, which can be used to represent a group of objects as a single entity.
+
+**9 Key interfaces of collection framework**
+* Collection interface is a root interface of collection framework.
+* Colection interfaces deinfes the most common method which can be applicalbe for any collection object
+* Collections is a class, Collection is an interface
+
+## List: 
+ * It is the child interface of collection
+ * If we want to represent a group of individual objects where insertion order is preserved and duplicates are allowed then we should go for list
+ collection - - -- - > list-> Arraylist, LinkedList, Vector.
+                        ArrayList ---- > LinkedList
+                        Vector --------> Stack
+*  Vector and stack classes are reenginered in 1.2 version to fit into collection framework.
 
 
